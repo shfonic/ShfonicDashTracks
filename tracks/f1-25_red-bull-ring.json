@@ -6,7 +6,7 @@
   "notes": "",
   "orientation": 160,
   "created": "2026-07-12T10:05:36Z",
-  "updated": "2026-07-21T03:37:06Z",
+  "updated": "2026-12-06T04:57:58Z",
   "author": "Richard Hawes",
   "left_edge": [
     [
@@ -8158,7 +8158,7 @@
     },
     {
       "name": "Back Straight",
-      "type": "corner",
+      "type": "straight",
       "start_m": 1441,
       "end_m": 2178
     },

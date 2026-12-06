@@ -17,13 +17,18 @@ Which tracks exist and what's filled in. `—` = not done yet — **contribution
 <!-- COVERAGE:START -->
 | Game | Track | Class lines | Pit | Sections | Gears | Notes |
 |---|---|---|:--:|:--:|:--:|---|
+| f1_17 | Red Bull Ring | formula1_2017 | ✅ | 13 | formula1_2017: — | Adopted from f1-25_red-bull-ring.json — same layout, verified by driving a lap. |
 | f1_17 | Sepang | formula1_2017 | ✅ | 16 | formula1_2017: — |  |
 | f1_25 | Abu Dhabi | f2, formula1, formula1_2026 | ✅ | 17 | f2: —<br>formula1: —<br>formula1_2026: — |  |
+| f1_25 | Austin | f2, formula1, formula1_2026 | ✅ | 26 | f2: —<br>formula1: —<br>formula1_2026: — |  |
 | f1_25 | Baku | f2, formula1, formula1_2026 | ✅ | 25 | f2: —<br>formula1: —<br>formula1_2026: — |  |
 | f1_25 | Hungaroring | f2, formula1, formula1_2026 | ✅ | 17 | f2: —<br>formula1: —<br>formula1_2026: — |  |
 | f1_25 | Imola | f2, formula1, formula1_2026 | ✅ | 19 | f2: —<br>formula1: —<br>formula1_2026: — |  |
+| f1_25 | Las Vegas | f2, formula1, formula1_2026 | ✅ | 26 | f2: —<br>formula1: —<br>formula1_2026: — |  |
+| f1_25 | Lusail | f2, formula1, formula1_2026 | ✅ | 17 | f2: —<br>formula1: —<br>formula1_2026: — |  |
 | f1_25 | Madrid | f2, formula1, formula1_2026 | ✅ | 26 | f2: —<br>formula1: —<br>formula1_2026: — |  |
 | f1_25 | Melbourne | f2, formula1, formula1_2026 | ✅ | 17 | f2: —<br>formula1: —<br>formula1_2026: — |  |
+| f1_25 | Mexico City | f2, formula1, formula1_2026 | ✅ | 20 | f2: —<br>formula1: —<br>formula1_2026: — |  |
 | f1_25 | Monza | f2, formula1, formula1_2026 | ✅ | 15 | f2: —<br>formula1: —<br>formula1_2026: — |  |
 | f1_25 | Red Bull Ring | f2, formula1, formula1_2026 | ✅ | 13 | f2: —<br>formula1: —<br>formula1_2026: — |  |
 | f1_25 | Sakhir | f2, formula1, formula1_2026 | ✅ | 16 | f2: —<br>formula1: —<br>formula1_2026: — |  |
