@@ -24,6 +24,8 @@ Which tracks exist and what's filled in. `—` = not done yet — **contribution
 | f1_25 | Baku | f2, formula1, formula1_2026 | ✅ | 25 | f2: —<br>formula1: —<br>formula1_2026: — |  |
 | f1_25 | Hungaroring | f2, formula1, formula1_2026 | ✅ | 17 | f2: —<br>formula1: —<br>formula1_2026: — |  |
 | f1_25 | Imola | f2, formula1, formula1_2026 | ✅ | 19 | f2: —<br>formula1: —<br>formula1_2026: — |  |
+| f1_25 | Interlagos | f2, formula1, formula1_2026 | ✅ | 19 | f2: —<br>formula1: —<br>formula1_2026: — |  |
+| f1_25 | Jeddah | f2, formula1, formula1_2026 | ✅ | 30 | f2: —<br>formula1: —<br>formula1_2026: — |  |
 | f1_25 | Las Vegas | f2, formula1, formula1_2026 | ✅ | 26 | f2: —<br>formula1: —<br>formula1_2026: — |  |
 | f1_25 | Lusail | f2, formula1, formula1_2026 | ✅ | 17 | f2: —<br>formula1: —<br>formula1_2026: — |  |
 | f1_25 | Madrid | f2, formula1, formula1_2026 | ✅ | 26 | f2: —<br>formula1: —<br>formula1_2026: — |  |
